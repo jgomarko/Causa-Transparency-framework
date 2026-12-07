@@ -88,10 +88,14 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 If you use this framework in your research, please cite our paper:
 
 ```
-@article{marko2025fairpath,
-  title={The Causal Transparency Framework: A Multi-Metric Approach to Algorithmic Accountability},
-  author={Marko, John Gabriel O. and Neagu, Ciprian Daniel and Anand, P.B},
-  journal={},
-  year={2025}
+@article{marko2026ctf,
+  title   = {The causal transparency framework: a multi-metric approach to algorithmic accountability},
+  author  = {Marko, John Gabriel O. and Neagu, Ciprian Daniel and Anand, P. B.},
+  journal = {AI and Ethics},
+  year    = {2026},
+  volume  = {6},
+  pages   = {205},
+  doi     = {10.1007/s43681-026-01043-0},
+  url     = {https://doi.org/10.1007/s43681-026-01043-0}
 }
 ```
